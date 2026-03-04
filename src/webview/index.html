@@ -17,12 +17,19 @@
   
 
   <div class="phone" id="phone">
+      <div class="side-controls" aria-hidden="true">
+        <span class="silent-switch"></span>
+        <span class="volume-button volume-up"></span>
+        <span class="volume-button volume-down"></span>
+        <span class="power-button"></span>
+      </div>
+
     <div class="screen" id="screen">
       <div class="status-bar" id="statusBar" aria-hidden="true">
         <div class="status-time" id="statusTime">9:41</div>
 
         <div class="dynamic-island" id="dynamicIsland">
-          <!-- <div class="camera-dot"></div> -->
+          <div class="camera-dot"></div>
         </div>
 
         <div class="status-right">
@@ -38,9 +45,10 @@
             </svg>
           </div>
 
-          <div class="battery-percent" id="batteryPercent">100%</div>
+          
           <div class="battery-icon" aria-hidden="true">
             <div class="battery-level" id="batteryLevel"></div>
+            <!-- <div class="battery-percent" id="batteryPercent">100%</div> -->
             <div class="battery-cap"></div>
           </div>
         </div>

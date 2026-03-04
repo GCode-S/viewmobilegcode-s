@@ -129,15 +129,86 @@ html::-webkit-scrollbar {
 
 .phone {
   position: relative;
-  width: 375px;
-  height: 812px;
+  box-sizing: border-box;
+  width: min(385px, calc(100vw - 24px), calc((100vh - 140px) * (385 / 812)));
+  height: auto;
+  aspect-ratio: 375 / 812;
+  max-height: calc(100vh - 140px);
   border-radius: 40px;
   padding: 12px;
-  background: black;
-  box-shadow: 0 0 40px rgba(0,0,0,0.7);
+  background:black;
+  border: 1px solid rgb(59, 59, 59);
   transition: transform 0.2s ease;
   transform-origin: center center;
   flex: 0 0 auto;
+}
+
+.camera-dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #202020;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.705);
+}
+
+.side-controls {
+  pointer-events: none;
+}
+
+.silent-switch,
+.volume-button,
+.power-button {
+  position: absolute;
+  background: linear-gradient(180deg, #5c5c5c 0%, #2d2d2d 60%, #4f4f4f 100%);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), 0 1px 3px rgba(0, 0, 0, 0.35);
+  z-index: 7;
+}
+
+.silent-switch {
+  left: -3px;
+  top: 104px;
+  width: 3px;
+  height: 28px;
+  border-radius: 2px 0 0 2px;
+}
+
+.volume-button {
+  left: -4px;
+  width: 4px;
+  border-radius: 2px 0 0 2px;
+}
+
+.volume-up {
+  top: 156px;
+  height: 56px;
+}
+
+.volume-down {
+  top: 226px;
+  height: 56px;
+}
+
+.power-button {
+  right: -4px;
+  top: 175px;
+  width: 4px;
+  height: 86px;
+  border-radius: 0 2px 2px 0;
+}
+
+@media (max-width: 640px), (max-height: 900px) {
+  .phone {
+    width: min(375px, calc(100vw - 15px), calc((100vh - 95px - 15px) * (375 / 812)));
+    max-height: calc(100vh - 95px - 15px);
+  }
+
+  .toolbar {
+    width: min(92vw, 760px);
+  }
+
+  .toolkit {
+    flex-wrap: wrap;
+  }
 }
 
 .screen {
@@ -146,7 +217,7 @@ html::-webkit-scrollbar {
   height: 100%;
   border-radius: 30px;
   overflow: hidden;
-  background-color: #27272723;
+  background-color: rgba(31, 31, 31, 0.849);
 }
 
 .status-bar {
@@ -192,7 +263,7 @@ html::-webkit-scrollbar {
   margin-left: auto;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
   margin-right: 18px;
 }
 
@@ -233,14 +304,15 @@ html::-webkit-scrollbar {
   
 }
 
-.battery-percent {
-  min-width: 31px;
-  text-align: right;
-  font-size: 12.1px;
-  line-height: 1;
-  letter-spacing: -0.05px;
-  font-variant-numeric: tabular-nums;
-}
+/* .battery-percent { */
+  /* min-width: 31px; */
+  /* color: transparent; */
+  /* text-align: right; */
+  /* font-size: 8px;  */
+  /* line-height: 1; */
+  /* letter-spacing: -0.05px; */
+  /* font-variant-numeric: tabular-nums; */
+/* } */
 
 .battery-icon {
   position: relative;

@@ -34,7 +34,8 @@ A extensão **Mobile Preview** permite abrir uma visualização em formato mobil
 
 **Visualização da extensão:**
 
-![Preview da extensão](media/image.png)
+![Preview da extensão](media/imageV2.png)
+![Preview da extensão](media/imagev2m.png)
 
 **Comando na paleta (`Ctrl+Shift+P`):**
 
@@ -72,7 +73,8 @@ A extensão **Mobile Preview** permite abrir uma visualização em formato mobil
 
 **Extension preview:**
 
-![Extension preview](media/image.png)
+![Extension preview](media/imageV2.png)
+![Preview da extensão](media/imagev2m.png)
 
 **Command in Command Palette (`Ctrl+Shift+P`):**
 
@@ -82,6 +84,6 @@ A extensão **Mobile Preview** permite abrir uma visualização em formato mobil
 
 ## 🧾 Release
 
-### `0.0.2`
+### `0.0.4`
 
 - 🎉 Initial release.

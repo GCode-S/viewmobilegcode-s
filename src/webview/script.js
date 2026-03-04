@@ -99,7 +99,7 @@ function updateClock() {
 
 function renderBattery(level) {
   const pct = Math.round(level * 100);
-  batteryPercent.textContent = `${pct}%`;
+  // batteryPercent.textContent = `${pct}%`;
   batteryLevel.style.width = `calc((100% - 3px) * ${pct / 100})`;
 }
 
